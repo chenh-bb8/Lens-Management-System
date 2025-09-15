@@ -1,0 +1,17 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/chenhao/Documents/NEU/CS5008/CS5008CODE/cs-5008-code-chenhbb8/FinalProject/lens_manager'
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _get_brand_priority, symObjAddr: 0x0, symBinAddr: 0x100002930, symSize: 0xB4 }
+  - { offsetInCU: 0xED, offset: 0xED, size: 0x8, addend: 0x0, symName: _get_brand_priority, symObjAddr: 0x0, symBinAddr: 0x100002930, symSize: 0xB4 }
+  - { offsetInCU: 0x115, offset: 0x115, size: 0x8, addend: 0x0, symName: _compare_default, symObjAddr: 0xB4, symBinAddr: 0x1000029E4, symSize: 0x1C0 }
+  - { offsetInCU: 0x191, offset: 0x191, size: 0x8, addend: 0x0, symName: _compare_by_new_price, symObjAddr: 0x274, symBinAddr: 0x100002BA4, symSize: 0x58 }
+  - { offsetInCU: 0x1E3, offset: 0x1E3, size: 0x8, addend: 0x0, symName: _compare_by_used_price, symObjAddr: 0x2CC, symBinAddr: 0x100002BFC, symSize: 0x58 }
+  - { offsetInCU: 0x235, offset: 0x235, size: 0x8, addend: 0x0, symName: _sort_lenses, symObjAddr: 0x324, symBinAddr: 0x100002C54, symSize: 0xA4 }
+  - { offsetInCU: 0x275, offset: 0x275, size: 0x8, addend: 0x0, symName: _load_lenses, symObjAddr: 0x3C8, symBinAddr: 0x100002CF8, symSize: 0x434 }
+  - { offsetInCU: 0x314, offset: 0x314, size: 0x8, addend: 0x0, symName: _print_lenses, symObjAddr: 0x7FC, symBinAddr: 0x10000312C, symSize: 0x164 }
+  - { offsetInCU: 0x362, offset: 0x362, size: 0x8, addend: 0x0, symName: _is_in_category, symObjAddr: 0x960, symBinAddr: 0x100003290, symSize: 0xE8 }
+  - { offsetInCU: 0x398, offset: 0x398, size: 0x8, addend: 0x0, symName: _filter_combined, symObjAddr: 0xA48, symBinAddr: 0x100003378, symSize: 0x578 }
+  - { offsetInCU: 0x5AF, offset: 0x5AF, size: 0x8, addend: 0x0, symName: _print_usage, symObjAddr: 0xFC0, symBinAddr: 0x1000038F0, symSize: 0x58 }
+  - { offsetInCU: 0x5D3, offset: 0x5D3, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x1018, symBinAddr: 0x100003948, symSize: 0x3BC }
+...
